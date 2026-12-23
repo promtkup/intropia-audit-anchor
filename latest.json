@@ -1,7 +1,7 @@
 {
   "format": "intropia-audit-anchor/1",
-  "at": "2026-12-22T19:15:12.029Z",
-  "rows": 1820,
-  "head": "ca8c6f57f5668811e652a2206cd39b15277d390aba89e98729b814ca251c6709",
-  "intact": true
+  "at": "2026-12-23T19:15:11.364Z",
+  "rows": 1923,
+  "head": "20429c0a2dd600dd2c997d9960a9961ae0b30755476dcabc348f3e8c70ed0fbd",
+  "intact": false
 }
